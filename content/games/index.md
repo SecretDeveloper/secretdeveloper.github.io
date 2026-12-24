@@ -19,10 +19,22 @@ menu:
         <p class="games-showcase__kicker">The arcade cabinet</p>
         <h2 id="more-games-title">More games</h2>
       </div>
-      <p>Ten projects, from open-air flying and open-water sailing to tactical battles, arcade runs, puzzles, and dungeon crawls.</p>
+      <p>Eleven projects, from open-air flying and open-water sailing to tactical battles, arcade runs, puzzles, and dungeon crawls.</p>
     </div>
 
     <div class="game-grid">
+      <article class="game-card game-card--surfr">
+        <div class="game-card__media">
+          <img src="/images/games/surfr.webp" width="800" height="450" alt="Windsurfer racing across a Pacific swell off Oʻahu at sunrise" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="game-card__body">
+          <p class="game-card__eyebrow">New · Windsurfing</p>
+          <h3>Surfr</h3>
+          <p>Catch a gust off Oʻahu, carve across rolling swells and launch into 360s and forward loops.</p>
+          <a class="game-action" href="/games/surfr/">Ride the wind <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
       <article class="game-card game-card--av8n">
         <div class="game-card__media">
           <img src="/images/games/av8n.webp" width="800" height="450" alt="Av8n plane chase over rolling green hills" fetchpriority="high" decoding="async" />
