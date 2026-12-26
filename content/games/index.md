@@ -30,7 +30,7 @@ menu:
         <div class="game-card__body">
           <p class="game-card__eyebrow">New · Skiing and snowboarding</p>
           <h3>Carvr</h3>
-          <p>Pick skis or a snowboard and follow the flags down three alpine trails. Weave between pines and rocks at your own pace.</p>
+          <p>Find your own line down a fresh mountain on skis or a snowboard. Carve through powder, slide across ice and launch into spins and flips.</p>
           <a class="game-action" href="/games/carvr/">Start a run <span aria-hidden="true">→</span></a>
         </div>
       </article>
