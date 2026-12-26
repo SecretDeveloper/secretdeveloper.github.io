@@ -19,10 +19,22 @@ menu:
         <p class="games-showcase__kicker">The arcade cabinet</p>
         <h2 id="more-games-title">More games</h2>
       </div>
-      <p>Eleven projects, from open-air flying and open-water sailing to tactical battles, arcade runs, puzzles, and dungeon crawls.</p>
+      <p>Twelve projects, from downhill skiing and open-water sailing to tactical battles, arcade runs, puzzles, and dungeon crawls.</p>
     </div>
 
     <div class="game-grid">
+      <article class="game-card game-card--carvr">
+        <div class="game-card__media">
+          <img src="/images/games/carvr.webp" width="800" height="450" alt="Skier in an orange jacket carving through powder above a mountain valley at sunrise" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="game-card__body">
+          <p class="game-card__eyebrow">New · Skiing and snowboarding</p>
+          <h3>Carvr</h3>
+          <p>Pick skis or a snowboard and follow the flags down three alpine trails. Weave between pines and rocks at your own pace.</p>
+          <a class="game-action" href="/games/carvr/">Start a run <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
       <article class="game-card game-card--surfr">
         <div class="game-card__media">
           <img src="/images/games/surfr.webp" width="800" height="450" alt="Windsurfer racing across a Pacific swell off Oʻahu at sunrise" fetchpriority="high" decoding="async" />
