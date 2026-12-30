@@ -25,12 +25,12 @@ menu:
     <div class="game-grid">
       <article class="game-card game-card--carvr">
         <div class="game-card__media">
-          <img src="/images/games/carvr.webp" width="800" height="450" alt="Skier in an orange jacket carving through powder above a mountain valley at sunrise" fetchpriority="high" decoding="async" />
+          <img src="/images/games/carvr.webp" width="800" height="450" alt="Snowboarder in an orange jacket riding through powder above a mountain valley at sunset" fetchpriority="high" decoding="async" />
         </div>
         <div class="game-card__body">
-          <p class="game-card__eyebrow">New · Skiing and snowboarding</p>
+          <p class="game-card__eyebrow">Endless snowboarding</p>
           <h3>Carvr</h3>
-          <p>Find your own line down a fresh mountain on skis or a snowboard. Carve through powder, slide across ice and launch into spins and flips.</p>
+          <p>Choose a mountain and see how far you can ride before your first crash. Carve through powder, clear rocks and land tricks to beat your best distance.</p>
           <a class="game-action" href="/games/carvr/">Start a run <span aria-hidden="true">→</span></a>
         </div>
       </article>
