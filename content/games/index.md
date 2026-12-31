@@ -19,7 +19,7 @@ menu:
         <p class="games-showcase__kicker">The arcade cabinet</p>
         <h2 id="more-games-title">More games</h2>
       </div>
-      <p>Twelve projects, from downhill skiing and open-water sailing to tactical battles, arcade runs, puzzles, and dungeon crawls.</p>
+      <p>Twelve projects, from snowboarding and open-water sailing to tactical battles, arcade runs, puzzles, and dungeon crawls.</p>
     </div>
 
     <div class="game-grid">
@@ -30,7 +30,7 @@ menu:
         <div class="game-card__body">
           <p class="game-card__eyebrow">Endless snowboarding</p>
           <h3>Carvr</h3>
-          <p>Choose a mountain and see how far you can ride before your first crash. Carve through powder, clear rocks and land tricks to beat your best distance.</p>
+          <p>Carve through forests, villages and rocky canyons on a fresh mountain every run. Land tricks and skim past obstacles for points before your first crash.</p>
           <a class="game-action" href="/games/carvr/">Start a run <span aria-hidden="true">→</span></a>
         </div>
       </article>
